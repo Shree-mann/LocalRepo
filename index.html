@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shreemann JH | Hardware Engineer Intern</title>
+    <title>Shreemann JH | Layout Engineer</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-[#0f172a] text-[#e2e8f0] antialiased scroll-smooth">
 
+    <!-- Header Section -->
     <header class="bg-[#1e293b] border-b border-[#334155] py-16 px-6 relative">
         <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-10">
             <div class="relative shrink-0">
@@ -18,206 +19,352 @@
             </div>
             <div class="flex-grow text-center md:text-left">
                 <div class="flex flex-wrap justify-center md:justify-start items-center gap-3 mb-3">
-                    <span class="bg-[#334155] text-[#f8fafc] px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase">Hardware Engineer Intern</span>
-                    <span class="bg-[#1e3a8a]/50 text-[#93c5fd] border border-[#2563eb]/30 px-3 py-1 rounded-md text-xs font-semibold uppercase">M.Tech VLSI</span>
+                    <span class="bg-[#2563eb] text-white px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase">Layout Engineer @ IBM</span>
+                    <span class="bg-[#1e3a8a]/50 text-[#93c5fd] border border-[#2563eb]/30 px-3 py-1 rounded-md text-xs font-semibold uppercase">M.Tech ECE (VLSI)</span>
                 </div>
                 <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-[#f8fafc] mb-3">Shreemann JH</h1>
                 <p class="text-lg text-[#94a3b8] font-light max-w-2xl leading-relaxed">
-                    M.Tech in ECE (VLSI) at <span class="text-[#f8fafc] font-medium">IIIT Delhi</span>. Specialize in Digital VLSI Design, RTL to GDS flows, Layout Automation, and custom circuit synthesis.
+                    M.Tech in ECE (VLSI) from <span class="text-[#f8fafc] font-medium">IIIT Delhi</span>, currently working as a <span class="text-[#f8fafc] font-medium">Layout Engineer at IBM</span>. Specialized in Digital VLSI Design, RTL to GDS Flow, Analog & Custom Layout Design, and SKILL Automation.
                 </p>
                 <div class="mt-6 flex flex-wrap justify-center md:justify-start gap-3 text-sm">
-                    <a href="mailto:shreemann24206@iiitd.ac.in" class="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-5 py-2.5 rounded-lg font-medium transition shadow-lg shadow-blue-900/30">Contact Email</a>
-                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/" target="_blank" class="bg-[#334155] hover:bg-[#475569] border border-[#475569] text-[#f8fafc] px-5 py-2.5 rounded-lg font-medium transition">LinkedIn</a>
+                    <a href="mailto:shreemann16.babu@gmail.com" class="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-5 py-2.5 rounded-lg font-medium transition shadow-lg shadow-blue-900/30 inline-flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/" target="_blank" class="bg-[#334155] hover:bg-[#475569] border border-[#475569] text-[#f8fafc] px-5 py-2.5 rounded-lg font-medium transition inline-flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        LinkedIn
+                    </a>
+                    <a href="assets/main_intel.pdf" target="_blank" class="bg-[#0f172a] hover:bg-[#1e293b] border border-[#334155] text-[#93c5fd] hover:text-[#f8fafc] px-5 py-2.5 rounded-lg font-medium transition inline-flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                        Download Resume
+                    </a>
                 </div>
             </div>
         </div>
     </header>
 
     <main class="max-w-5xl mx-auto px-6 py-12">
+        <!-- Highlights / Overview Cards -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
             <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md">
-                <p class="text-[#64748b] text-xs font-bold uppercase tracking-wider mb-1">Current Role</p>
-                <p class="text-lg font-bold text-[#f8fafc]">Hardware Intern @ IBM</p>
-                <p class="text-[#94a3b8] text-xs mt-0.5">Analog IO Layout Team</p>
+                <p class="text-[#64748b] text-xs font-bold uppercase tracking-wider mb-1">Current Position</p>
+                <p class="text-lg font-bold text-[#f8fafc]">Layout Engineer @ IBM</p>
+                <p class="text-[#94a3b8] text-xs mt-0.5">Cadence Virtuoso &bull; SKILL &bull; Python</p>
             </div>
             <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md">
                 <p class="text-[#64748b] text-xs font-bold uppercase tracking-wider mb-1">Postgraduate Standing</p>
                 <p class="text-xl font-bold text-[#3b82f6]">9.46 CGPA</p>
-                <p class="text-[#94a3b8] text-xs mt-0.5">IIIT Delhi — M.Tech ECE (VLSI)</p>
+                <p class="text-[#94a3b8] text-xs mt-0.5">IIIT Delhi — M.Tech ECE (VLSI) (2024 – 2026)</p>
             </div>
             <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md">
                 <p class="text-[#64748b] text-xs font-bold uppercase tracking-wider mb-1">Undergraduate Standing</p>
                 <p class="text-xl font-bold text-[#93c5fd]">8.6034 CGPA</p>
-                <p class="text-[#94a3b8] text-xs mt-0.5">SASTRA University — B.Tech Honors </p>
+                <p class="text-[#94a3b8] text-xs mt-0.5">SASTRA University — B.Tech Honors ECE (2019 – 2023)</p>
             </div>
         </div>
 
+        <!-- Skills Section -->
         <section class="mb-16">
-            <h2 class="text-2xl font-bold text-[#f8fafc] mb-6 tracking-tight">Technical Toolset</h2>
+            <h2 class="text-2xl font-bold text-[#f8fafc] mb-6 tracking-tight">Skills & Technical Toolset</h2>
             <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md space-y-4 text-sm">
-                <div>
-                    <span class="font-semibold text-[#94a3b8] inline-block w-36">Expertise Areas:</span>
-                    <span class="text-[#cbd5e1]">Digital VLSI Design, RTL to GDS Flow, Physical Design, Layout Automation</span>
+                <div class="flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                    <span class="font-semibold text-[#94a3b8] shrink-0 w-44">Expertise Area:</span>
+                    <span class="text-[#cbd5e1]">Digital VLSI Design, RTL to GDS Flow, Layout Design</span>
                 </div>
                 <hr class="border-[#334155]">
-                <div>
-                    <span class="font-semibold text-[#94a3b8] inline-block w-36">EDA Tools & Software:</span>
-                    <span class="text-[#cbd5e1]">Cadence Virtuoso, Genus, Innovus, Tempus, Conformal, Xilinx Vivado, ModelSim, ELDO, Yosys, OpenSTA, KeilµVision</span>
+                <div class="flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                    <span class="font-semibold text-[#94a3b8] shrink-0 w-44">Programming Languages:</span>
+                    <span class="text-[#cbd5e1]">C, C++, Python, Verilog HDL, TCL Scripting, Cadence SKILL, OpenAccess Python</span>
                 </div>
                 <hr class="border-[#334155]">
-                <div>
-                    <span class="font-semibold text-[#94a3b8] inline-block w-36">Programming:</span>
-                    <span class="text-[#cbd5e1]">Verilog HDL, Python, C, C++, SKILL Scripting, LaTeX</span>
+                <div class="flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                    <span class="font-semibold text-[#94a3b8] shrink-0 w-44">Tools & Technologies:</span>
+                    <span class="text-[#cbd5e1]">Cadence Virtuoso, Xilinx Vivado, ModelSim, Keil µVision, ELDO, Genus, Innovus, Tempus, Conformal, Yosys, OpenSTA</span>
+                </div>
+                <hr class="border-[#334155]">
+                <div class="flex flex-col md:flex-row md:items-start gap-1 md:gap-4">
+                    <span class="font-semibold text-[#94a3b8] shrink-0 w-44">Technical Electives:</span>
+                    <span class="text-[#cbd5e1]">Memory Design and Testing, VLSI Design Flow</span>
                 </div>
             </div>
         </section>
 
+        <!-- Work Experience Section -->
         <section class="mb-16">
-            <h2 class="text-2xl font-bold text-[#f8fafc] mb-6 tracking-tight">Professional History</h2>
+            <h2 class="text-2xl font-bold text-[#f8fafc] mb-6 tracking-tight">Work Experience</h2>
             <div class="space-y-6">
+                <!-- IBM Full Time -->
                 <div class="bg-[#1e293b] p-6 rounded-xl border-l-4 border-[#2563eb] border-t border-r border-b border-[#334155] shadow-md">
-                    <div class="flex justify-between items-start mb-2">
+                    <div class="flex flex-col sm:flex-row justify-between sm:items-start gap-1 mb-2">
                         <div>
-                            <h3 class="text-lg font-bold text-[#f8fafc]">Hardware Engineer Intern</h3>
-                            <p class="text-sm font-medium text-[#94a3b8]">IBM — Analog IO Layout Team</p>
+                            <div class="flex items-center gap-2">
+                                <h3 class="text-lg font-bold text-[#f8fafc]">Layout Engineer</h3>
+                                <span class="text-[10px] bg-[#2563eb]/20 text-[#60a5fa] border border-[#2563eb]/40 px-2 py-0.5 rounded font-semibold uppercase">Full Time</span>
+                            </div>
+                            <p class="text-sm font-medium text-[#94a3b8]">IBM &bull; Cadence Virtuoso, SKILL, Python</p>
                         </div>
-                        <span class="text-xs bg-[#334155] text-[#f8fafc] px-2 py-1 rounded font-medium">Apr 2026 – Present</span>
+                        <span class="text-xs bg-[#334155] text-[#f8fafc] px-2.5 py-1 rounded font-medium self-start">Jul 2026 – Present</span>
                     </div>
-                    <ul class="text-sm text-[#cbd5e1] space-y-1.5 list-disc list-inside mt-3">
-                        <li>Developing complex SKILL PCell scripts to achieve high-performance design layout automation.</li>
-                        <li>Deploying automated layout engineering techniques across custom high-speed IO circuit building blocks.</li>
-                        <li>Gaining continuous foundational exposure to IBM's proprietary advanced layout methodologies.</li>
+                    <ul class="text-sm text-[#cbd5e1] space-y-2 list-disc list-inside mt-4">
+                        <li><span class="text-[#f8fafc] font-medium">2nm Technology:</span> PB device PCells (NFET/PFET) and ESD protection PCells using SKILL.</li>
+                        <li><span class="text-[#f8fafc] font-medium">Technology Migration:</span> Migrated layouts and track patterns from one technology node to another, updating layers and DRC rules.</li>
+                        <li><span class="text-[#f8fafc] font-medium">Analog Layout:</span> Layout of analog sub-blocks with LVS/DRC clean and PDV cleanup.</li>
+                        <li><span class="text-[#f8fafc] font-medium">Automation:</span> Developed SKILL automation framework and EM-safe via count calculator.</li>
                     </ul>
                 </div>
 
+                <!-- IBM Intern -->
                 <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md">
-                    <div class="flex justify-between items-start mb-2">
+                    <div class="flex flex-col sm:flex-row justify-between sm:items-start gap-1 mb-2">
                         <div>
-                            <h3 class="text-base font-bold text-[#f8fafc]">Analyst Intern</h3>
+                            <div class="flex items-center gap-2">
+                                <h3 class="text-base font-bold text-[#f8fafc]">Layout PCell Designer Intern</h3>
+                                <span class="text-[10px] bg-[#334155] text-[#94a3b8] px-2 py-0.5 rounded font-semibold uppercase">Internship</span>
+                            </div>
+                            <p class="text-sm text-[#94a3b8]">IBM</p>
+                        </div>
+                        <span class="text-xs text-[#94a3b8] font-medium">Jan 2026 – Jul 2026</span>
+                    </div>
+                    <p class="text-sm text-[#cbd5e1]">Designed High Voltage PB devices using Advanced SKILL programming and Cadence Virtuoso.</p>
+                </div>
+
+                <!-- Deloitte USI -->
+                <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md">
+                    <div class="flex flex-col sm:flex-row justify-between sm:items-start gap-1 mb-2">
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <h3 class="text-base font-bold text-[#f8fafc]">Analyst Intern</h3>
+                                <span class="text-[10px] bg-[#334155] text-[#94a3b8] px-2 py-0.5 rounded font-semibold uppercase">Internship</span>
+                            </div>
                             <p class="text-sm text-[#94a3b8]">Deloitte USI</p>
                         </div>
-                        <span class="text-xs text-[#64748b] font-medium">Aug 2023 – Dec 2023</span>
+                        <span class="text-xs text-[#94a3b8] font-medium">Aug 2023 – Dec 2023</span>
                     </div>
-                    <p class="text-sm text-[#cbd5e1]">Engineered custom components using Salesforce infrastructure, Apex programming, and Lightning Web Components (LWC) for enterprise-tier internal project frameworks.</p>
+                    <p class="text-sm text-[#cbd5e1]">Completed Salesforce Training and engineered custom components with Apex programming, Java, LWC, and Aura for an internal enterprise project.</p>
                 </div>
                 
+                <!-- Avay BioSciences -->
                 <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md">
-                    <div class="flex justify-between items-start mb-2">
+                    <div class="flex flex-col sm:flex-row justify-between sm:items-start gap-1 mb-2">
                         <div>
-                            <h3 class="text-base font-bold text-[#f8fafc]">Junior Electronics Engineer</h3>
+                            <div class="flex items-center gap-2">
+                                <h3 class="text-base font-bold text-[#f8fafc]">Junior Electronics Engineer</h3>
+                                <span class="text-[10px] bg-[#334155] text-[#94a3b8] px-2 py-0.5 rounded font-semibold uppercase">Internship</span>
+                            </div>
                             <p class="text-sm text-[#94a3b8]">Avay BioSciences Private Limited</p>
                         </div>
-                        <span class="text-xs text-[#64748b] font-medium">Jan 2023 – May 2023</span>
+                        <span class="text-xs text-[#94a3b8] font-medium">Jan 2023 – May 2023</span>
                     </div>
-                    <p class="text-sm text-[#cbd5e1]">Architected and verified system-level electrical PCB hardware structures for automated Bio-3D printing systems using EAGLE and low-level firmware architecture configuration in Embedded C.</p>
+                    <p class="text-sm text-[#cbd5e1]">Managed assembly and design functionality of electrical circuitry for Bio-3D printers using Embedded C, Arduino, and EAGLE.</p>
                 </div>
             </div>
         </section>
 
+        <!-- Projects Section -->
         <section class="mb-16">
-            <h2 class="text-2xl font-bold text-[#f8fafc] mb-6 tracking-tight">Engineering Projects</h2>
+            <h2 class="text-2xl font-bold text-[#f8fafc] mb-6 tracking-tight">Projects in M.Tech</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Project 1 -->
                 <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors">
                     <div>
-                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Aug – Dec 2024 | Team Size: 4</span>
-                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">SRAM NAND 9:512 Row Decoder </h3>
-                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">Calculated critical circuit limits via Logical Effort optimizations. Modeled full pre/post-decode block parameters and mapped out layout arrays for the primary pre-decoder stage.</p>
+                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Memory Design &bull; Custom Layout</span>
+                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">SRAM NAND 9:512 Row Decoder</h3>
+                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">
+                            Designed pre/post-decode row decoder using logical effort optimization. Implemented the physical layout of the pre-decode stage.
+                        </p>
                     </div>
-                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/716512609/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">Review Documentation &rarr;</a>
+                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/716512609/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">View Project Documentation &rarr;</a>
                 </div>
 
+                <!-- Project 2 -->
                 <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors">
                     <div>
-                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Aug – Dec 2024 | Team Size: 4</span>
-                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Implementation of Elevator Logic (RTL to GDS)</h3>
-                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">Executed comprehensive implementation runs across full synthesis, physical cell placements, design rule validations, and detailed Clock Tree Synthesis (CTS) balancing structures.</p>
+                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Memory Architecture &bull; ELDO / DRC / LVS</span>
+                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Design of 8T SRAM Cell (1R/1W)</h3>
+                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">
+                            Complete schematic to layout of an 8T SRAM cell and 32×32 array with custom cell-sharing and guard rings; verified using ELDO, EZwave, and DRC/LVS.
+                        </p>
                     </div>
-                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/717322849/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">Review Documentation &rarr;</a>
+                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/716261625/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">View Project Documentation &rarr;</a>
                 </div>
 
+                <!-- Project 3 -->
                 <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors">
                     <div>
-                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Aug – Dec 2024 | Team Size: 4</span>
-                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Telescopic Operational Transconductance Amplifier</h3>
-                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">Developed structural schematics and swept frequency response curves for Cascoded OTA models against benchmark standard 5-Transistor topologies to gauge gain changes.</p>
+                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Analog CMOS &bull; Circuit Analysis</span>
+                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Single Stage OTA (Operational Transconductance Amplifier)</h3>
+                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">
+                            Telescopic OTA design with comprehensive AC analysis of gain, bandwidth, CMRR, and slew rate; evaluated performance benchmarks against a standard 5-transistor OTA topology.
+                        </p>
                     </div>
-                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/1889026891/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">Review Documentation &rarr;</a>
+                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/1889026891/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">View Project Documentation &rarr;</a>
                 </div>
 
+                <!-- Project 4 -->
                 <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors">
                     <div>
-                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Jan – May 2025 | Team Size: 4</span>
-                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Design of 8T SRAM Cell Array (1R/1W)</h3>
-                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">Delivered a 32x32 custom cell array block utilizing advanced mirroring, guard ring distribution, and cell-sharing arrangements. Ran parametric DRC/LVS clean-ups using ELDO engines.</p>
+                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">RTL to GDS &bull; Physical Design</span>
+                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">RTL to GDS Flow for Elevator Logic</h3>
+                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">
+                            Full ASIC implementation flow covering Synthesis, Static Timing Analysis (STA), Equivalence Checking, and Place & Route (P&R) utilizing Cadence Genus, Tempus, Conformal, and Innovus.
+                        </p>
                     </div>
-                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/716261625/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">Review Documentation &rarr;</a>
+                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/717322849/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">View Project Documentation &rarr;</a>
                 </div>
 
-                <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors md:col-span-2">
+                <!-- Project 5 -->
+                <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors">
                     <div>
-                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Jan – May 2025 | Team Size: 4</span>
-                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Design & Development of IEEE 802.11a Architecture on ZC706</h3>
-                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">Engineered and verified a fully operational IEEE 802.11a baseband transceiver on a ZedBoard/ZC706 SoC hardware target. Integrated orthogonal frequency division multiplexing (OFDM) logic to verify communication links.</p>
+                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">Timing & Reliability &bull; ARM Cortex-M0</span>
+                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">Critical Path Analysis & In-Situ Monitor Insertion</h3>
+                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">
+                            Executed RTL to GDS physical design flow (45nm/65nm) with critical path identification and in-situ monitoring on an M0 ARM Cortex processor core and ISCAS benchmark circuits.
+                        </p>
                     </div>
-                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/713670076/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">Review Documentation &rarr;</a>
+                    <span class="text-xs font-semibold text-[#64748b] tracking-wider uppercase">M.Tech VLSI Project</span>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md flex flex-col justify-between transition-colors">
+                    <div>
+                        <span class="text-[10px] uppercase font-bold text-[#3b82f6] tracking-wider">FPGA &bull; SoC Design &bull; Zynq ZC706</span>
+                        <h3 class="text-lg font-bold text-[#f8fafc] mt-0.5 mb-2">IEEE 802.11a Transceiver on ZC706</h3>
+                        <p class="text-[#94a3b8] text-sm leading-relaxed mb-4">
+                            Baseband transceiver architecture implementation with receiver migrated to Programmable Logic (PL) on a Xilinx Zynq SoC (ZC706) platform.
+                        </p>
+                    </div>
+                    <a href="https://www.linkedin.com/in/shreemann-j-h-6680621a2/overlay/Project/713670076/treasury/?profileId=ACoAAC9ZlzABfum0LCBxhr5NBCINK8ypt8IHZBc" target="_blank" class="text-xs font-bold text-[#3b82f6] hover:text-[#60a5fa] tracking-wider uppercase inline-flex items-center gap-1">View Project Documentation &rarr;</a>
                 </div>
             </div>
         </section>
 
+        <!-- Education & Leadership & Honors Grid -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            <div class="md:col-span-2 space-y-6">
-                <h2 class="text-2xl font-bold text-[#f8fafc] tracking-tight">Education Background</h2>
-                <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md space-y-4">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h4 class="font-bold text-[#f8fafc] text-sm">New Prince Matriculation Higher Secondary School</h4>
-                            <p class="text-xs text-[#94a3b8]">HSC (PCMB) — State Board</p>
+            <div class="md:col-span-2 space-y-8">
+                <!-- Education Background -->
+                <div>
+                    <h2 class="text-2xl font-bold text-[#f8fafc] tracking-tight mb-6">Education Background</h2>
+                    <div class="bg-[#1e293b] p-6 rounded-xl border border-[#334155] shadow-md space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-[#f8fafc] text-sm">Indraprastha Institute of Information Technology, Delhi (IIITD)</h4>
+                                <p class="text-xs text-[#94a3b8]">M.Tech in Electronics & Communication Engineering (VLSI)</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-xs font-semibold text-[#3b82f6] block">CGPA: 9.46</span>
+                                <span class="text-[11px] text-[#64748b]">2024 – 2026</span>
+                            </div>
                         </div>
-                        <span class="text-xs font-semibold text-[#3b82f6]">92.8% | 2019</span>
-                    </div>
-                    <hr class="border-[#334155]">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h4 class="font-bold text-[#f8fafc] text-sm">New Prince Matriculation Higher Secondary School</h4>
-                            <p class="text-xs text-[#94a3b8]">SSLC — State Board</p>
+                        <hr class="border-[#334155]">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-[#f8fafc] text-sm">SASTRA University, Thanjavur</h4>
+                                <p class="text-xs text-[#94a3b8]">B.Tech, Honors in Electronics & Communication Engineering</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-xs font-semibold text-[#3b82f6] block">CGPA: 8.6034</span>
+                                <span class="text-[11px] text-[#64748b]">2019 – 2023</span>
+                            </div>
                         </div>
-                        <span class="text-xs font-semibold text-[#3b82f6]">98.0% | 2017</span>
+                        <hr class="border-[#334155]">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-[#f8fafc] text-sm">New Prince Matriculation Higher Secondary School</h4>
+                                <p class="text-xs text-[#94a3b8]">HSC (PCMB) — State Board</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-xs font-semibold text-[#3b82f6] block">92.8%</span>
+                                <span class="text-[11px] text-[#64748b]">2018 – 2019</span>
+                            </div>
+                        </div>
+                        <hr class="border-[#334155]">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-[#f8fafc] text-sm">New Prince Matriculation Higher Secondary School</h4>
+                                <p class="text-xs text-[#94a3b8]">SSLC — State Board</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-xs font-semibold text-[#3b82f6] block">98.0%</span>
+                                <span class="text-[11px] text-[#64748b]">2016 – 2017</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <h2 class="text-xl font-bold text-[#f8fafc] tracking-tight pt-2">Leadership Roles</h2>
-                <div class="bg-[#1e293b] p-5 rounded-xl border border-[#334155] shadow-md text-sm space-y-2 text-[#cbd5e1]">
-                    <p>&bull; <span class="font-semibold text-[#f8fafc]">Placement Coordinator</span> — M.Tech, IIIT Delhi (2025 – Present)</p>
-                    <p>&bull; <span class="font-semibold text-[#f8fafc]">Placement Coordinator</span> — B.Tech, SASTRA University (2022)</p>
-                    <p>&bull; <span class="font-semibold text-[#f8fafc]">Technical Events Head & Coordinator</span> — SASTRA University</p>
+                <!-- Positions of Responsibility -->
+                <div>
+                    <h2 class="text-xl font-bold text-[#f8fafc] tracking-tight mb-4">Positions of Responsibility</h2>
+                    <div class="bg-[#1e293b] p-5 rounded-xl border border-[#334155] shadow-md text-sm space-y-2.5 text-[#cbd5e1]">
+                        <div class="flex items-center justify-between">
+                            <p>&bull; <span class="font-semibold text-[#f8fafc]">Placement Coordinator</span> — M.Tech, IIIT Delhi</p>
+                            <span class="text-xs text-[#64748b]">Apr 2025 – Dec 2025</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <p>&bull; <span class="font-semibold text-[#f8fafc]">Junior Electronics Engineer</span> — Internship, Avay BioSciences</p>
+                            <span class="text-xs text-[#64748b]">Jan 2023 – May 2023</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <p>&bull; <span class="font-semibold text-[#f8fafc]">Placement Coordinator</span> — B.Tech, SASTRA University</p>
+                            <span class="text-xs text-[#64748b]">May 2022 – Dec 2022</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <p>&bull; <span class="font-semibold text-[#f8fafc]">Technical Events - Head & Coordinator</span> — SASTRA University</p>
+                            <span class="text-xs text-[#64748b]">Aug 2022 – May 2023</span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <div class="space-y-6">
-                <h2 class="text-2xl font-bold text-[#f8fafc] tracking-tight">Honors</h2>
-                <div class="bg-gradient-to-b from-[#1e293b] to-[#0f172a] p-6 rounded-xl border border-[#334155] shadow-md space-y-4 text-sm">
-                    <div>
-                        <p class="text-[10px] uppercase font-bold tracking-widest text-[#64748b] mb-0.5">Professional Certification</p>
-                        <p class="font-semibold text-[#f8fafc]">Salesforce Platform Developer I</p>
+            <!-- Awards & Interests Sidebar -->
+            <div class="space-y-8">
+                <!-- Awards and Achievements -->
+                <div>
+                    <h2 class="text-2xl font-bold text-[#f8fafc] tracking-tight mb-6">Achievements</h2>
+                    <div class="bg-gradient-to-b from-[#1e293b] to-[#0f172a] p-6 rounded-xl border border-[#334155] shadow-md space-y-5 text-sm">
+                        <div>
+                            <p class="text-[10px] uppercase font-bold tracking-widest text-[#3b82f6] mb-1">Athletic Achievement</p>
+                            <p class="font-semibold text-[#f8fafc]">Gold Medal in Speed Skating Championship</p>
+                            <p class="text-xs text-[#94a3b8]">District Level</p>
+                        </div>
+                        <hr class="border-[#334155]">
+                        <div>
+                            <p class="text-[10px] uppercase font-bold tracking-widest text-[#3b82f6] mb-1">Professional Certification</p>
+                            <p class="font-semibold text-[#f8fafc]">Salesforce Platform Developer I</p>
+                            <p class="text-xs text-[#94a3b8]">Developer Certification</p>
+                        </div>
                     </div>
-                    <div>
-                        <p class="text-[10px] uppercase font-bold tracking-widest text-[#64748b] mb-0.5">Industry Award</p>
-                        <p class="font-semibold text-[#f8fafc]">Employee of the Month Award</p>
-                    </div>
-                    <div>
-                        <p class="text-[10px] uppercase font-bold tracking-widest text-[#64748b] mb-0.5">Athletic Honor</p>
-                        <p class="font-semibold text-[#f8fafc]">Gold Medal — Speed Skating Championship (District Level)</p>
+                </div>
+
+                <!-- Interests and Hobbies -->
+                <div>
+                    <h2 class="text-xl font-bold text-[#f8fafc] tracking-tight mb-4">Interests & Hobbies</h2>
+                    <div class="bg-[#1e293b] p-5 rounded-xl border border-[#334155] shadow-md text-sm space-y-2.5 text-[#cbd5e1]">
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#3b82f6]">&bull;</span>
+                            <span>Reading Books</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#3b82f6]">&bull;</span>
+                            <span>Arts — Drawing & Painting</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[#3b82f6]">&bull;</span>
+                            <span>Listening to Music</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </main>
 
+    <!-- Footer Section -->
     <footer class="bg-[#0f172a] text-[#64748b] py-12 px-6 text-center border-t border-[#334155] text-xs">
-        <div class="max-w-5xl mx-auto space-y-1">
-            <p class="font-medium text-[#94a3b8]">Shreemann JH | IBM Hardware Engineer Intern</p>
-            <p>103, 7A/1, Mangala Flats, Mahalakshmi Nagar, Adambakkam, Chennai - 600088</p>
-            <p class="opacity-60 pt-4">Updated <span id="current-date">July 2026</span>.</p> 
+        <div class="max-w-5xl mx-auto space-y-1.5">
+            <p class="font-medium text-[#94a3b8] text-sm">Shreemann JH &bull; Layout Engineer @ IBM</p>
+            <p>103, 7A/1, Mangala Flats, Mahalakshmi Nagar, 7th cross, Adambakkam, Chennai - 600088</p>
+            <p class="text-[#94a3b8]"><a href="mailto:shreemann16.babu@gmail.com" class="hover:underline text-[#3b82f6]">shreemann16.babu@gmail.com</a></p>
+            <p class="opacity-60 pt-4">Last Updated: <span id="current-date">December 2026</span></p> 
         </div>
     </footer>
 
